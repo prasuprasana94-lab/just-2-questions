@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Just 2 Questions</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .step {
+      display: none;
+    }
+
+    .active {
+      display: block;
+    }
+
+    input {
+      width: 90%;
+      max-width: 400px;
+      padding: 12px;
+      margin: 10px 0 20px;
+      font-size: 16px;
+    }
+
+    button {
+      padding: 12px 25px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- STEP 1 -->
+  <div id="step1" class="step active">
+    <h2>Please bava… ee steps follow avachu ga 🤌</h2>
+    <button onclick="showStep2()">START</button>
+  </div>
+
+  <!-- STEP 2 -->
+  <div id="step2" class="step">
+    <h2>Just 2 Questions 🤍</h2>
+
+    <p>Na midha mi feeling enti?</p>
+    <input type="text" id="answer1" placeholder="Type your answer...">
+
+    <p>Na lo miku em istam?</p>
+    <input type="text" id="answer2" placeholder="Type your answer...">
+
+    <br>
+    <button onclick="submitAnswers()">SUBMIT</button>
+  </div>
+<!-- STEP 3 -->
+<div id="step3" class="step">
+  <h1 id="count">5</h1>
+</div>
+
+<!-- STEP 4 -->
+<div id="step4" class="step">
+  <h2>Unlocked ❤️</h2>
+
+  <div id="message1">
+    <pre style="white-space: pre-wrap; text-align: left; font-family: Arial, sans-serif; line-height: 1.7; font-size: 16px;">
+Hlo bava [{idi AI kadhu e text antha na own ga cheptuna }]
+E matter ela start cheyaloo artam avadam ledhu .. Naku telisi meru edi total chadavaru but if incase meru chadivaru antey na feelings ento artam auvtae bava 
+(Mi range ki mi personality ki nenu mi kalli nail ki kuda sariponu  alantidi ..ila cheptuna ani em anukokandi )
+    </pre>
+    <button onclick="showMessage(2)">Let's begin 🤍</button>
+  </div>
+
+  <div id="message2" style="display:none;">
+    <pre style="white-space: pre-wrap; text-align: left; font-family: Arial, sans-serif; line-height: 1.7; font-size: 16px;">
+*Em aendhooo emo telidhu . First time sandhya vadina marriage lo mimalini chusina degara nunchi edo teliyani feeling 
+
+#e feeling name ento telidhu telisina vallu love antaru nenu emo kadhu anta
+
+*E clg ki ravadam mitho matladam mitho godava padam.. ani Anni chala bagunae 
+
+     #asla e clg ki vachinde mikosam ... Intlo vadhu ana nenu adey clg ki veltha ani chepi admission teskuna 🥹
+    </pre>
+    <button onclick="showMessage(3)">And then… 🌸</button>
+  </div>
+
+  <div id="message3" style="display:none;">
+    <pre style="white-space: pre-wrap; text-align: left; font-family: Arial, sans-serif; line-height: 1.7; font-size: 16px;">
+🫠Perma una chota bayam untundhi antaru ....nijame nenu mimalini chusina pratisari na mata tadapadi potundhi 
+✅ Manamu chala times meet ayamu kani 
+June 27th 2025 lo  meru nakosam kg degariki ravadam akkada meet avadam bagundhi 🤗
+@ co incidence  antey idey emo same date June 27th 2026 lo meru ma room degariki vacharu laptop ivadaniki ..
+
+*Idi anta vadhu bava ....final ga chepalisindhi cheptha meru antey istam ,perma ....mikosam em aena chestha ..
+
+Nadi ippudu start aena love kadhu 5 years of love 😩 but I couldn't express
+    </pre>
+    <button onclick="showMessage(4)">One more thing 🫠</button>
+  </div>
+
+  <div id="message4" style="display:none;">
+    <pre style="white-space: pre-wrap; text-align: left; font-family: Arial, sans-serif; line-height: 1.7; font-size: 16px;">
+Bcz mi life lo inkoka ammayi undhi ani telisina time lo badha vesindhi .....inka stop chedham anukuna lover una miku ibbandi vadhu ani 
+Taruvata  breakup ani cheparu .
+
+👫mi madhya em jarigindhooo emo telidhu bava ..but as per u said meru settle avale ani vadilesindhi nijam aetey tanu unlucky anukondi 
+
+⌛5 years wait chesina nenu ippudu nduku cheptuna antey ..after u settled nenu vachi cheptey..Anni unae ani vachindhi anukuntaru 
+♥️ Mi degara em lennapudu mi life lo ki vasthanu with ur permission ...mi life lo ki Anni vache varaku unta
+    </pre>
+    <button onclick="showMessage(5)">Now the real story 🫶</button>
+  </div>
+
+  <div id="message5" style="display:none;">
+    <pre style="white-space: pre-wrap; text-align: left; font-family: Arial, sans-serif; line-height: 1.7; font-size: 16px;">
+      Miku chepalisina matallu eno ..Andhulo konni ila mi mundhu 🥺..meru dhuram auvtaru emo ani bayam ga undi 
+
+🤧Mi past ento kuda avasaram ledhu Naku ...nenu mitho una present moments challu 
+
+Kani dec 9th 2025 lo jarigina aa oka incident valla Naku inka bayam ga undhi bava 😟 meru ma chelli ichey priority Naku ivaledhu ani 
+
+🫩 Whatever I know miku na midha ey feeling ledhu ani  
+Inka na avala avadhu ..na manasulo una Mata chepaaa
+    </pre>
+    <button onclick="showMessage(6)">Almost there 🥺</button>
+  </div>
+
+  <div id="message6" style="display:none;">
+    <pre style="white-space: pre-wrap; text-align: left; font-family: Arial, sans-serif; line-height: 1.7; font-size: 16px;">
+🌹love you bava ....idi na feelings
+Meru yes 🙂‍↕️ no whatever ...I am ready to take 
+But meru time teskoni Chepandi 
+
+😣 One side love  antey chala kastam ...meru oka roju natho oka mata anaru... Naku evaru unaru nuvvu thappa ..na gurinchi Anni niku telusu ani 
+
+Mi gurinchi Anni telusu ..aena kuda merey kavalli ani korukuntuna 
+
+😿 Meru chepindhi vinta em cheptey adi chestha 
+Picchi anukondi inkemana anukondi 
+    </pre>
+    <button onclick="showMessage(7)">Finally… ❤️</button>
+  </div>
+
+  <div id="message7" style="display:none;">
+    <h2>🤌mi decision kosam nenu enni days aena wait chestha</h2>
+  </div>
+</div>
+  <script>
+  function showMessage(number) {
+  document.getElementById("message1").style.display = "none";
+  document.getElementById("message2").style.display = "none";
+  document.getElementById("message3").style.display = "none";
+  document.getElementById("message4").style.display = "none";
+  document.getElementById("message5").style.display = "none";
+  document.getElementById("message6").style.display = "none";
+  document.getElementById("message7").style.display = "none";
+
+  document.getElementById("message" + number).style.display = "block";
+}
+  
+    function showStep2() {
+  document.getElementById("step1").classList.remove("active");
+  document.getElementById("step2").classList.add("active");
+}
+
+function submitAnswers() {
+  const answer1 = document.getElementById("answer1").value;
+  const answer2 = document.getElementById("answer2").value;
+
+  if (answer1 === "" || answer2 === "") {
+    alert("Please answer both questions 🤍");
+    return;
+  }
+
+  document.getElementById("step2").classList.remove("active");
+  document.getElementById("step3").classList.add("active");
+
+  startCountdown();
+}
+
+function startCountdown() {
+  let number = 5;
+  document.getElementById("count").textContent = number;
+
+  const timer = setInterval(function() {
+    number--;
+
+    if (number === 0) {
+      clearInterval(timer);
+      document.getElementById("step3").classList.remove("active");
+      document.getElementById("step4").classList.add("active");
+    } else {
+      document.getElementById("count").textContent = number;
+    }
+  }, 1000);
+}
+  </script>
+
+</body>
+</html>
